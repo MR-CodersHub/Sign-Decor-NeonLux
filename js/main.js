@@ -16,9 +16,6 @@ document.addEventListener('DOMContentLoaded', function () {
   // Theme Toggle
   initThemeToggle();
 
-  // RTL Layout Toggle
-  initRTL();
-
   // Scroll Animations
   initScrollAnimations();
 
@@ -110,9 +107,8 @@ function initThemeToggle() {
   root.setAttribute('data-theme', saved);
   updateThemeIcons(saved);
 
-  // Attach strictly to theme toggle elements (excluding any RTL toggles)
+  // Attach strictly to theme toggle elements
   document.querySelectorAll('.theme-toggle-btn, .theme-toggle').forEach(toggle => {
-    if (toggle.classList.contains('rtl-toggle-btn') || toggle.classList.contains('rtl-toggle')) return;
     toggle.addEventListener('click', (e) => {
       e.stopPropagation();
       const current = root.getAttribute('data-theme') || 'dark';
@@ -127,9 +123,8 @@ function initThemeToggle() {
 function updateThemeIcons(theme) {
   const isDark = theme === 'dark';
   const nextTheme = isDark ? 'light' : 'dark';
-  // Target ONLY theme toggle buttons, NEVER modify RTL toggle buttons
+  // Target ONLY theme toggle buttons
   document.querySelectorAll('.theme-toggle-btn, .theme-toggle').forEach(toggle => {
-    if (toggle.classList.contains('rtl-toggle-btn') || toggle.classList.contains('rtl-toggle')) return;
     toggle.setAttribute('aria-label', `Switch to ${nextTheme} theme`);
     toggle.title = `Switch to ${nextTheme} theme`;
     const icon = toggle.querySelector('i');
@@ -823,78 +818,6 @@ document.querySelectorAll('.newsletter-form').forEach(form => {
     }
   });
 });
-
-// ======= RTL LAYOUT TOGGLE =======
-// Dedicated direction switcher completely independent from theme switching.
-// Uses dedicated bi-arrow-left-right icon, static RTL/LTR label, and persists choice in localStorage ('neonDir').
-function initRTL() {
-  const root = document.documentElement;
-
-  const updateRTLUI = (dir) => {
-    const isRtl = dir === 'rtl';
-    root.setAttribute('dir', isRtl ? 'rtl' : 'ltr');
-    try { localStorage.setItem('neonDir', isRtl ? 'rtl' : 'ltr'); } catch (err) {}
-
-    const nextText = isRtl ? 'LTR' : 'RTL';
-    const accessibleLabel = isRtl ? 'Switch to left-to-right layout' : 'Switch to right-to-left layout';
-
-    document.querySelectorAll('.rtl-toggle-btn, .rtl-toggle').forEach((btn) => {
-      btn.setAttribute('aria-label', accessibleLabel);
-      btn.title = accessibleLabel;
-      const labelSpan = btn.querySelector('.rtl-label, .rtl-text');
-      if (labelSpan) {
-        labelSpan.textContent = nextText;
-      } else {
-        const icon = btn.querySelector('i');
-        if (icon) {
-          btn.innerHTML = '';
-          btn.appendChild(icon);
-          const span = document.createElement('span');
-          span.className = 'rtl-label';
-          span.textContent = nextText;
-          btn.appendChild(span);
-        } else {
-          btn.innerHTML = `<i class="bi bi-arrow-left-right" aria-hidden="true"></i> <span class="rtl-label">${nextText}</span>`;
-        }
-      }
-    });
-  };
-
-  let saved = 'ltr';
-  try { saved = localStorage.getItem('neonDir') || 'ltr'; } catch (err) {}
-  if (saved !== 'rtl') saved = 'ltr';
-
-  // Fallback for pages without pre-rendered RTL toggle buttons
-  const existingRtl = document.querySelectorAll('.rtl-toggle-btn, .rtl-toggle');
-  if (existingRtl.length === 0) {
-    document.querySelectorAll('.theme-toggle-btn, .theme-toggle').forEach((t) => {
-      if (t.classList.contains('rtl-toggle-btn') || t.classList.contains('rtl-toggle')) return;
-      if (t.nextElementSibling && (t.nextElementSibling.classList.contains('rtl-toggle-btn') || t.nextElementSibling.classList.contains('rtl-toggle'))) return;
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'rtl-toggle-btn';
-      btn.innerHTML = '<i class="bi bi-arrow-left-right" aria-hidden="true"></i> <span class="rtl-label">RTL</span>';
-      if (getComputedStyle(t).position === 'fixed') {
-        btn.style.position = 'fixed';
-        btn.style.top = '16px';
-        btn.style.right = '64px';
-        btn.style.zIndex = '1000';
-      }
-      t.after(btn);
-    });
-  }
-
-  document.querySelectorAll('.rtl-toggle-btn, .rtl-toggle').forEach((btn) => {
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const current = root.getAttribute('dir') || 'ltr';
-      const next = current === 'rtl' ? 'ltr' : 'rtl';
-      updateRTLUI(next);
-    });
-  });
-
-  updateRTLUI(saved);
-}
 
 // ======= IMAGE FALLBACK (broken images never show as broken) =======
 (function initImageFallback() {

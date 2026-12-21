@@ -5,597 +5,172 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet" />
-  <meta name="description" content="Custom Neon Signs Service — Full details on NeonLux's premium neon sign creation process, specifications, options, pricing and more." />
-  <title>Service Details — Custom Neon Signs | NeonLux</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Bebas+Neue&family=Pacifico&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet" />
+  <meta name="description" content="Detailed specifications, sizing, acrylic backing options, and project case studies for NeonLux custom LED neon signs." />
+  <title>Sign Specifications &amp; Case Studies — NeonLux</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23FF2D78'/><stop offset='1' stop-color='%23B020FF'/></linearGradient></defs><rect width='64' height='64' rx='14' fill='url(%23g)'/><path d='M35 6 14 36h11l-2 22 21-30H33l2-22z' fill='white'/></svg>" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
   <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
+<body class="home-redesign">
 
-<div class="cursor-glow" id="cursorGlow"></div>
-<div class="lightbox-overlay" id="lightboxOverlay">
-  <button class="lightbox-close"><i class="bi bi-x-lg"></i></button>
-  <img src="" alt="Neon Sign" class="lightbox-img" />
+<!-- Page Loader -->
+<div class="page-loader" id="pageLoader">
+  <div class="particles-bg"></div>
+  <div class="loader-logo"><span class="logo-mark" aria-hidden="true"><img src="./images/contact-sculpture.png" alt=""></span><span class="logo-text">NeonLux</span></div>
+  <div class="loader-bar"><div class="loader-progress"></div></div>
 </div>
 
-<!-- NAVBAR -->
+<!-- Lightbox -->
+<div class="lightbox-overlay" id="lightboxOverlay">
+  <button class="lightbox-close" aria-label="Close preview"><i class="bi bi-x-lg"></i></button>
+  <img src="./images/contact-sculpture.png" alt="Neon Sign Preview" class="lightbox-img" />
+</div>
+
+<!-- ===== NAVBAR ===== -->
 <nav class="navbar navbar-expand-lg" id="mainNavbar">
   <div class="container">
-    <a class="navbar-brand" href="index.html"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="logo-text">Neon<span>Lux</span></span></a>
+    <a class="navbar-brand" href="index.html"><span class="logo-mark" aria-hidden="true"><img src="./images/contact-sculpture.png" alt=""></span><span class="logo-text">NeonLux</span></a>
     <div class="nav-trigger-group d-lg-none">
       <button type="button" class="theme-toggle-btn" id="themeToggleMobile" aria-label="Switch to light theme" title="Toggle theme"><i class="bi bi-sun-fill"></i></button>
-      <button type="button" class="rtl-toggle-btn" id="rtlToggleMobile" aria-label="Switch to right-to-left layout" title="Switch layout direction"><i class="bi bi-arrow-left-right" aria-hidden="true"></i> <span class="rtl-label">RTL</span></button>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
     </div>
+
     <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav mx-auto">
+      <ul class="navbar-nav mx-auto">
         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="home2.html">Home2</a></li>
         <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
         <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
         <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
+
       <div class="nav-actions">
         <button type="button" class="theme-toggle-btn d-none d-lg-flex" id="themeToggleDesktop" aria-label="Switch to light theme" title="Toggle theme"><i class="bi bi-sun-fill"></i></button>
-        <button type="button" class="rtl-toggle-btn d-none d-lg-inline-flex" id="rtlToggleDesktop" aria-label="Switch to right-to-left layout" title="Switch layout direction"><i class="bi bi-arrow-left-right" aria-hidden="true"></i> <span class="rtl-label">RTL</span></button>
-        <a href="contact.html" class="btn-neon btn-neon-sm">Request a Quote <i class="bi bi-arrow-right"></i></a>
+        <a href="contact.html" class="btn-pill-arrow btn-pill-sm">
+          Request Quote <span class="pill-circle"><i class="bi bi-arrow-right"></i></span>
+        </a>
       </div>
     </div>
   </div>
 </nav>
 
-<!-- PAGE HERO -->
-<section class="page-hero">
-  <div class="page-hero-bg particles-bg">
-    <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=1600&auto=format&fit=crop" alt="Precision LED craftsmanship detail" />
-    <div class="hero-overlay"></div>
-  </div>
-  <div class="container" style="position:relative;z-index:2;">
-    <div class="row justify-content-center text-center">
-      <div class="col-lg-8">
-        <div class="badge-neon mb-3" data-aos="fade-up"><i class="bi bi-lightbulb" aria-hidden="true"></i> Service Deep Dive</div>
-        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">Custom Neon <span class="neon-text">Word Signs</span></h1>
-        <p class="hero-desc mx-auto" data-aos="fade-up" data-aos-delay="200">Everything you need to know about our flagship service — specifications, options, pricing and the full creation process.</p>
-        <div class="hero-cta d-flex flex-wrap gap-3 justify-content-center" data-aos="fade-up" data-aos-delay="300">
-          <a href="contact.html" class="btn-neon btn-neon-lg"><i class="bi bi-lightning-fill"></i> Order Your Sign</a>
-          <a href="services.html" class="btn-neon-outline btn-neon-lg"><i class="bi bi-grid-3x3-gap-fill"></i> All Services</a>
-        </div>
+<!-- ===== SUBHERO ===== -->
+<section class="nx-subhero">
+  <div class="nx-hero-backdrop" aria-hidden="true"></div>
+  <div class="nx-hero-vignette" aria-hidden="true"></div>
+  <div class="container">
+    <div class="row align-items-end g-4">
+      <div class="col-lg-8" data-aos="fade-up">
+        <span class="nx-eyebrow">SPECIFICATIONS &amp; CASE STUDIES</span>
+        <h1 class="nx-subhero-title">Engineering Every <span>Luminous Detail</span></h1>
+        <p class="nx-section-copy mb-0" style="max-width:600px;">
+          From 6mm CNC-cut acrylic backboards to IP54 outdoor sealing and wireless dimming, explore how every NeonLux installation is built.
+        </p>
+      </div>
+      <div class="col-lg-4 text-lg-end" data-aos="fade-up">
+        <a href="contact.html" class="btn-pill-arrow">Commission Yours <span class="pill-circle"><i class="bi bi-arrow-right"></i></span></a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== SECTION 1: PRODUCT GALLERY + OVERVIEW ===== -->
-<section class="section-pad">
+<!-- ===== CASE STUDIES ===== -->
+<section class="nx-section" id="project-case-studies">
   <div class="container">
-    <div class="row g-5 align-items-start">
-      <!-- Gallery -->
-      <div class="col-lg-6" data-aos="fade-right">
-        <div class="product-zoom-wrapper mb-3" data-lightbox="images/dream-big-blue-neon.jpg">
-          <img src="images/dream-big-blue-neon.jpg" alt="Custom LED neon word sign glowing in modern interior" style="width:100%;height:420px;object-fit:cover;border-radius:20px;" loading="lazy" />
-        </div>
-        <div class="row g-3">
-          <div class="col-4">
-            <div class="product-zoom-wrapper" data-lightbox="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=800">
-              <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=300&auto=format&fit=crop" alt="Neon sign brick wall mount detail" style="width:100%;height:100px;object-fit:cover;border-radius:12px;border:2px solid var(--glass-border);" loading="lazy" />
-            </div>
-          </div>
-          <div class="col-4">
-            <div class="product-zoom-wrapper" data-lightbox="https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=800">
-              <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=300&auto=format&fit=crop" alt="LED neon flex tube craftsmanship close-up" style="width:100%;height:100px;object-fit:cover;border-radius:12px;border:2px solid var(--glass-border);" loading="lazy" />
-            </div>
-          </div>
-          <div class="col-4">
-            <div class="product-zoom-wrapper" data-lightbox="https://images.unsplash.com/photo-1615873968403-89e068629265?w=800">
-              <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?w=300&auto=format&fit=crop" alt="Neon sign room styling in bedroom" style="width:100%;height:100px;object-fit:cover;border-radius:12px;border:2px solid var(--glass-border);" loading="lazy" />
-            </div>
-          </div>
+    <div class="row g-4 mb-5">
+      <div class="col-lg-4" data-aos="fade-up">
+        <div class="nx-service-card ">
+          <div class="nx-card-meta-row"><span class="nx-card-index">CASE 01</span><span class="nx-card-badge-pill">60cm &times; 24cm</span></div>
+          <img src="images/dream-big-blue-neon.jpg" alt="Dream Big blue neon sign" class="nx-service-thumb" style="height:210px;" loading="lazy" />
+          <h3 class="nx-service-title">DREAM BIG — Bedroom Studio</h3>
+          <p class="nx-service-desc">8mm silicone neon flex on contour-cut clear acrylic with 10-step wireless remote dimmer.</p>
+          <a href="contact.html?sign=dream-big" class="btn-pill-arrow btn-pill-sm mt-auto align-self-start">Order Similar <span class="pill-circle"><i class="bi bi-arrow-right"></i></span></a>
         </div>
       </div>
 
-      <!-- Details -->
-      <div class="col-lg-6" data-aos="fade-left">
-        <div class="badge-neon mb-3"><i class="bi bi-star-fill" aria-hidden="true"></i> Bestseller</div>
-        <h2 style="font-size:2rem;font-weight:800;margin-bottom:12px;">Custom LED Neon Word Sign</h2>
-        <div class="rating mb-3">★★★★★ <span style="color:var(--t3);font-size:0.9rem;margin-left:8px;">4.9 (2,847 reviews)</span></div>
-        <div style="font-size:2.5rem;font-weight:900;background:var(--g-pink);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:20px;">£79 – £349</div>
-        <p style="color:var(--t2);line-height:1.8;margin-bottom:24px;">Our premium custom LED neon word sign is handcrafted from flexible neon-flex tubing on a clear or colored backing. Any text, any color, any font. Built to last 50,000+ hours with whisper-quiet operation.</p>
-
-        <!-- Color Selection -->
-        <div class="mb-4">
-          <label class="form-label" style="font-weight:600;">Neon Color:</label>
-          <div class="d-flex gap-3 mt-2 flex-wrap">
-            <div class="color-swatch active" style="background:#ff2d78;" title="Hot Pink"></div>
-            <div class="color-swatch" style="background:#00d4ff;" title="Electric Blue"></div>
-            <div class="color-swatch" style="background:#39ff14;" title="Neon Green"></div>
-            <div class="color-swatch" style="background:#bf00ff;" title="Purple"></div>
-            <div class="color-swatch" style="background:#fffc00;" title="Yellow"></div>
-            <div class="color-swatch" style="background:#ff6b00;" title="Orange"></div>
-            <div class="color-swatch" style="background:#ffffff;border:2px solid var(--glass-border);" title="Warm White"></div>
-            <div class="color-swatch" style="background:linear-gradient(135deg,#ff2d78,#00d4ff,#bf00ff);" title="Multi-Color"></div>
-          </div>
-        </div>
-
-        <!-- Size Selection -->
-        <div class="mb-4">
-          <label class="form-label" style="font-weight:600;">Size:</label>
-          <div class="d-flex gap-2 mt-2 flex-wrap" id="sizeOptions">
-            <button class="filter-btn active" style="padding:8px 16px;font-size:0.85rem;">30–50cm <small>(£79)</small></button>
-            <button class="filter-btn" style="padding:8px 16px;font-size:0.85rem;">50–90cm <small>(£149)</small></button>
-            <button class="filter-btn" style="padding:8px 16px;font-size:0.85rem;">90–130cm <small>(£229)</small></button>
-            <button class="filter-btn" style="padding:8px 16px;font-size:0.85rem;">130cm+ <small>(£349)</small></button>
-          </div>
-        </div>
-
-        <div class="d-flex gap-3 flex-wrap mb-4">
-          <a href="contact.html" class="btn-primary btn-lg flex-fill justify-content-center"><i class="bi bi-lightning-fill"></i> Order Now</a>
-          <a href="contact.html" class="btn-secondary btn-lg"><i class="bi bi-chat-dots-fill"></i> Get Quote</a>
-        </div>
-
-        <div class="d-flex gap-4 flex-wrap" style="padding:20px;background:var(--bg-1);border-radius:16px;">
-          <div style="text-align:center;">
-            <div style="font-size:1.3rem;"><i class="bi bi-rocket-takeoff" aria-hidden="true"></i></div>
-            <div style="font-size:0.8rem;color:var(--t3);margin-top:4px;">3–7 Day<br>Production</div>
-          </div>
-          <div style="text-align:center;">
-            <div style="font-size:1.3rem;"><i class="bi bi-shield-check" aria-hidden="true"></i></div>
-            <div style="font-size:0.8rem;color:var(--t3);margin-top:4px;">3-Year<br>Warranty</div>
-          </div>
-          <div style="text-align:center;">
-            <div style="font-size:1.3rem;"><i class="bi bi-globe" aria-hidden="true"></i></div>
-            <div style="font-size:0.8rem;color:var(--t3);margin-top:4px;">Free UK<br>Shipping</div>
-          </div>
-          <div style="text-align:center;">
-            <div style="font-size:1.3rem;"><i class="bi bi-check-circle-fill" aria-hidden="true"></i></div>
-            <div style="font-size:0.8rem;color:var(--t3);margin-top:4px;">CE & UKCA<br>Certified</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== SECTION 2: TECHNICAL SPECS ===== -->
-<section class="section-pad" style="background:var(--bg-1);">
-  <div class="container">
-    <div class="text-center section-header">
-      <div class="badge-neon mb-3" data-aos="fade-up"><i class="bi bi-clipboard-check" aria-hidden="true"></i> Specifications</div>
-      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Technical <span>Specifications</span></h2>
-    </div>
-    <div class="row g-4">
-      <div class="col-lg-6" data-aos="fade-right">
-        <div class="glass-card h-100">
-          <h5 style="font-weight:700;margin-bottom:20px;color:var(--pink);"><i class="bi bi-lightning-charge" aria-hidden="true"></i> Electrical</h5>
-          <table style="width:100%;border-collapse:collapse;">
-            <tr style="border-bottom:1px solid var(--glass-border);">
-              <td style="padding:12px 0;color:var(--t2);font-size:0.9rem;">Power Source</td>
-              <td style="padding:12px 0;font-weight:600;text-align:right;">12V DC, adapter included</td>
-            </tr>
-            <tr style="border-bottom:1px solid var(--glass-border);">
-              <td style="padding:12px 0;color:var(--t2);font-size:0.9rem;">Power Consumption</td>
-              <td style="padding:12px 0;font-weight:600;text-align:right;">8–18W (size dependent)</td>
-            </tr>
-            <tr style="border-bottom:1px solid var(--glass-border);">
-              <td style="padding:12px 0;color:var(--t2);font-size:0.9rem;">Lifespan</td>
-              <td style="padding:12px 0;font-weight:600;text-align:right;">50,000+ hours</td>
-            </tr>
-            <tr style="border-bottom:1px solid var(--glass-border);">
-              <td style="padding:12px 0;color:var(--t2);font-size:0.9rem;">Control Options</td>
-              <td style="padding:12px 0;font-weight:600;text-align:right;">Dimmer / Remote / App</td>
-            </tr>
-            <tr>
-              <td style="padding:12px 0;color:var(--t2);font-size:0.9rem;">Certifications</td>
-              <td style="padding:12px 0;font-weight:600;text-align:right;">CE, UKCA, RoHS</td>
-            </tr>
-          </table>
-        </div>
-      </div>
-      <div class="col-lg-6" data-aos="fade-left">
-        <div class="glass-card h-100">
-          <h5 style="font-weight:700;margin-bottom:20px;color:var(--blue);"><i class="bi bi-rulers" aria-hidden="true"></i> Physical</h5>
-          <table style="width:100%;border-collapse:collapse;">
-            <tr style="border-bottom:1px solid var(--glass-border);">
-              <td style="padding:12px 0;color:var(--t2);font-size:0.9rem;">Material</td>
-              <td style="padding:12px 0;font-weight:600;text-align:right;">Premium LED neon flex</td>
-            </tr>
-            <tr style="border-bottom:1px solid var(--glass-border);">
-              <td style="padding:12px 0;color:var(--t2);font-size:0.9rem;">Backing</td>
-              <td style="padding:12px 0;font-weight:600;text-align:right;">Clear / Black / White acrylic</td>
-            </tr>
-            <tr style="border-bottom:1px solid var(--glass-border);">
-              <td style="padding:12px 0;color:var(--t2);font-size:0.9rem;">Available Sizes</td>
-              <td style="padding:12px 0;font-weight:600;text-align:right;">30cm to 300cm+ wide</td>
-            </tr>
-            <tr style="border-bottom:1px solid var(--glass-border);">
-              <td style="padding:12px 0;color:var(--t2);font-size:0.9rem;">Weight</td>
-              <td style="padding:12px 0;font-weight:600;text-align:right;">0.4kg – 2.8kg</td>
-            </tr>
-            <tr>
-              <td style="padding:12px 0;color:var(--t2);font-size:0.9rem;">Mounting</td>
-              <td style="padding:12px 0;font-weight:600;text-align:right;">Wall screws / hanging wire</td>
-            </tr>
-          </table>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== SECTION 2B: COMPLETED PROJECT CASE STUDIES & CRAFTSMANSHIP ===== -->
-<section class="section-pad" id="project-case-studies" style="background:var(--bg-0);">
-  <div class="container">
-    <div class="text-center section-header">
-      <div class="badge-neon mb-3" data-aos="fade-up"><i class="bi bi-clipboard2-check"></i> Verified Deliverables</div>
-      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Completed Project <span>Case Studies</span></h2>
-      <p class="section-subtitle mx-auto" data-aos="fade-up" data-aos-delay="200">Explore technical specifications, client requirements, and delivered engineering outcomes from recent bespoke sign installations.</p>
-    </div>
-
-    <div class="row g-4">
-      <!-- Case Study 1 -->
-      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="0">
-        <article class="project-card h-100" id="project-dream-big">
-          <div class="project-card-media">
-            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700&auto=format&fit=crop" alt="Dream Big custom hot pink neon sign mounted above master bed" loading="lazy" />
-            <span class="project-card-badge">Residential</span>
-            <span class="project-card-price">£149 Delivered</span>
-          </div>
-          <div class="project-card-body">
-            <h3 class="project-card-title">DREAM BIG — Master Bedroom Sanctuary</h3>
-            <div class="project-card-subtitle"><i class="bi bi-geo-alt"></i> 60cm × 24cm • Hot Pink (625nm)</div>
-            <p class="project-card-desc">Handcrafted cursive LED neon engineered as an ambient headboard feature with zero buzzing noise.</p>
-            
-            <div class="project-card-section">
-              <div class="project-card-section-label"><i class="bi bi-flag"></i> Client Challenge</div>
-              <p>Homeowner wanted soothing bedtime reading light without glare, heat emissions, or the buzzing hum typical of high-voltage transformers.</p>
-            </div>
-
-            <div class="project-card-section">
-              <div class="project-card-section-label"><i class="bi bi-tools"></i> Engineering &amp; Materials</div>
-              <p>12V silicone LED flex mounted on 5mm optical cast acrylic backplate with precision CNC contour edging and inline RF wireless touch dimmer.</p>
-            </div>
-
-            <div class="project-specs-grid">
-              <div class="project-spec-item">
-                <span class="project-spec-label">Voltage &amp; Power</span>
-                <span class="project-spec-value">12V DC • 14W</span>
-              </div>
-              <div class="project-spec-item">
-                <span class="project-spec-label">Acoustics</span>
-                <span class="project-spec-value">0dB Silent</span>
-              </div>
-              <div class="project-spec-item">
-                <span class="project-spec-label">Dimming Range</span>
-                <span class="project-spec-value">10% – 100% RF</span>
-              </div>
-              <div class="project-spec-item">
-                <span class="project-spec-label">Mounting</span>
-                <span class="project-spec-value">Laser Standoffs</span>
-              </div>
-            </div>
-
-            <div class="project-card-results">
-              <strong>Delivered Outcome:</strong> 85% energy reduction vs glass tubes, cool-to-touch safety within arm's reach of bed, and 10-minute damage-free wall install.
-            </div>
-
-            <div class="project-card-actions">
-              <a href="contact.html?sign=dream-big" class="btn-primary btn-sm"><i class="bi bi-lightning-fill"></i> Order Sign</a>
-              <a href="contact.html?inquiry=specs" class="btn-secondary btn-sm"><i class="bi bi-file-earmark-text"></i> Custom Quote</a>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Case Study 2 -->
       <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
-        <article class="project-card h-100" id="project-game-over">
-          <div class="project-card-media">
-            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=700&auto=format&fit=crop" alt="Game Over electric blue gaming room battlestation neon" loading="lazy" />
-            <span class="project-card-badge" style="background:rgba(0,109,152,0.85);border-color:rgba(0,200,248,0.4);">Esports Studio</span>
-            <span class="project-card-price">£179 Delivered</span>
-          </div>
-          <div class="project-card-body">
-            <h3 class="project-card-title">GAME OVER — Battlestation Broadcast Rig</h3>
-            <div class="project-card-subtitle"><i class="bi bi-controller"></i> 80cm × 30cm • Electric Blue (465nm)</div>
-            <p class="project-card-desc">Studio-grade anti-flicker signage designed specifically for Twitch streaming battlestation backgrounds.</p>
-            
-            <div class="project-card-section">
-              <div class="project-card-section-label"><i class="bi bi-flag"></i> Client Challenge</div>
-              <p>Webcam sensor banding and high-speed shutter flicker caused by conventional pulse drivers during 1080p60 live broadcasts.</p>
-            </div>
-
-            <div class="project-card-section">
-              <div class="project-card-section-label"><i class="bi bi-tools"></i> Engineering &amp; Materials</div>
-              <p>High-frequency &gt;20kHz PWM constant-current power circuit, non-reflective smoke acrylic backboard, and drywall anchor hardware.</p>
-            </div>
-
-            <div class="project-specs-grid">
-              <div class="project-spec-item">
-                <span class="project-spec-label">Voltage &amp; Power</span>
-                <span class="project-spec-value">12V DC • 18W</span>
-              </div>
-              <div class="project-spec-item">
-                <span class="project-spec-label">Camera Sync</span>
-                <span class="project-spec-value">Flicker-Free &gt;20kHz</span>
-              </div>
-              <div class="project-spec-item">
-                <span class="project-spec-label">Backboard</span>
-                <span class="project-spec-value">5mm Smoke Cast</span>
-              </div>
-              <div class="project-spec-item">
-                <span class="project-spec-label">Lifespan</span>
-                <span class="project-spec-value">50,000+ Hours</span>
-              </div>
-            </div>
-
-            <div class="project-card-results">
-              <strong>Delivered Outcome:</strong> Zero rolling shutter lines or camera moire effects on streaming feeds, crisp deep blue contrast, and durable continuous runtime.
-            </div>
-
-            <div class="project-card-actions">
-              <a href="contact.html?sign=game-over" class="btn-primary btn-sm"><i class="bi bi-lightning-fill"></i> Order Sign</a>
-              <a href="contact.html?inquiry=gaming" class="btn-secondary btn-sm"><i class="bi bi-file-earmark-text"></i> Custom Quote</a>
-            </div>
-          </div>
-        </article>
+        <div class="nx-service-card ">
+          <div class="nx-card-meta-row"><span class="nx-card-index">CASE 02</span><span class="nx-card-badge-pill">80cm &times; 30cm</span></div>
+          <img src="images/love-pink-neon.jpg" alt="Love pink neon sign" class="nx-service-thumb" style="height:210px;" loading="lazy" />
+          <h3 class="nx-service-title">LOVE — Lounge Statement</h3>
+          <p class="nx-service-desc">Hot pink high-CRI LED flex mounted on midnight-tinted acrylic for zero glare and deep contrast.</p>
+          <a href="contact.html?sign=love" class="btn-pill-arrow btn-pill-sm mt-auto align-self-start">Order Similar <span class="pill-circle"><i class="bi bi-arrow-right"></i></span></a>
+        </div>
       </div>
 
-      <!-- Case Study 3 -->
       <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
-        <article class="project-card h-100" id="project-open-24-7">
-          <div class="project-card-media">
-            <img src="https://images.unsplash.com/photo-1550559014-0ff3ad4b23ea?w=700&auto=format&fit=crop" alt="Open 24/7 commercial storefront neon sign" loading="lazy" />
-            <span class="project-card-badge" style="background:rgba(194,0,90,0.85);border-color:rgba(255,45,120,0.4);">Commercial</span>
-            <span class="project-card-price">£229 Delivered</span>
-          </div>
-          <div class="project-card-body">
-            <h3 class="project-card-title">OPEN 24/7 — Commercial Storefront Display</h3>
-            <div class="project-card-subtitle"><i class="bi bi-shop"></i> 100cm × 38cm • Pink &amp; Blue Dual Tint</div>
-            <p class="project-card-desc">High-candela commercial window neon that pierces sunlight reflection for high-street foot traffic conversion.</p>
-            
-            <div class="project-card-section">
-              <div class="project-card-section-label"><i class="bi bi-flag"></i> Client Challenge</div>
-              <p>Heavy afternoon sun reflections on storefront glazing obscured opening hours, leading to lost customer visits and inquiries.</p>
-            </div>
-
-            <div class="project-card-section">
-              <div class="project-card-section-label"><i class="bi bi-tools"></i> Engineering &amp; Materials</div>
-              <p>Ultra-dense SMD2835 diode core yielding 1,400 lm/m, IP54 silicone exterior seal, and heavy-duty 6mm reinforced acrylic backing with steel chain.</p>
-            </div>
-
-            <div class="project-specs-grid">
-              <div class="project-spec-item">
-                <span class="project-spec-label">Voltage &amp; Power</span>
-                <span class="project-spec-value">12V DC • 28W</span>
-              </div>
-              <div class="project-spec-item">
-                <span class="project-spec-label">Illumination</span>
-                <span class="project-spec-value">1,400 lm/m High-Lux</span>
-              </div>
-              <div class="project-spec-item">
-                <span class="project-spec-label">Ingress Rating</span>
-                <span class="project-spec-value">IP54 Weather-Proof</span>
-              </div>
-              <div class="project-spec-item">
-                <span class="project-spec-label">Certification</span>
-                <span class="project-spec-value">CE &amp; UKCA Certified</span>
-              </div>
-            </div>
-
-            <div class="project-card-results">
-              <strong>Delivered Outcome:</strong> Unmatched 50m daytime visibility cutting through window glare, compliant with UK retail fire &amp; low-voltage building safety.
-            </div>
-
-            <div class="project-card-actions">
-              <a href="contact.html?sign=open-24-7" class="btn-primary btn-sm"><i class="bi bi-lightning-fill"></i> Order Sign</a>
-              <a href="contact.html?inquiry=commercial" class="btn-secondary btn-sm"><i class="bi bi-file-earmark-text"></i> Custom Quote</a>
-            </div>
-          </div>
-        </article>
+        <div class="nx-service-card ">
+          <div class="nx-card-meta-row"><span class="nx-card-index">CASE 03</span><span class="nx-card-badge-pill">120cm &times; 42cm</span></div>
+          <img src="images/wedding-mr-mrs-neon.jpg" alt="Mr and Mrs wedding neon" class="nx-service-thumb" style="height:210px;" loading="lazy" />
+          <h3 class="nx-service-title">MR &amp; MRS — Floral Arch</h3>
+          <p class="nx-service-desc">2700K warm-white script with reinforced hanging chains for outdoor and indoor floral arches.</p>
+          <a href="contact.html?sign=mr-mrs" class="btn-pill-arrow btn-pill-sm mt-auto align-self-start">Order Similar <span class="pill-circle"><i class="bi bi-arrow-right"></i></span></a>
+        </div>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- ===== SECTION 3: DETAILED PROCESS ===== -->
-<section class="section-pad">
-  <div class="container">
-    <div class="text-center section-header">
-      <div class="badge-neon mb-3" data-aos="fade-up"><i class="bi bi-tools" aria-hidden="true"></i> Our Process</div>
-      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">From Order to <span>Glow</span></h2>
-    </div>
-    <div class="row g-4">
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
-        <div class="glass-card" style="border-left:3px solid var(--pink);">
-          <div style="font-size:2rem;margin-bottom:12px;"><i class="bi bi-pencil-square" aria-hidden="true"></i></div>
-          <h5 style="font-weight:700;margin-bottom:8px;">1. You Submit Your Design</h5>
-          <p style="font-size:0.9rem;color:var(--t2);">Tell us your text, font preference, color, size and backing color. Use our online form or WhatsApp us directly.</p>
-          <div style="font-size:0.8rem;color:var(--pink);font-weight:600;margin-top:8px;"><i class="bi bi-stopwatch" aria-hidden="true"></i> Takes: 5 minutes</div>
+    <!-- Sizing & FAQ -->
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-6" data-aos="fade-up">
+        <span class="nx-eyebrow">SIZING TIERS</span>
+        <h2 class="nx-section-heading mb-4">Transparent Size Guide</h2>
+        <div class="nx-process-list">
+          <div class="nx-process-row active" style="grid-template-columns:100px 1fr auto;">
+            <span class="nx-process-code" style="font-size:1.3rem;">50cm</span>
+            <p class="nx-process-desc">Compact desk, shelf &amp; bedroom accent &bull; from &pound;99</p>
+            <span class="nx-process-tag">Small</span>
+          </div>
+          <div class="nx-process-row" style="grid-template-columns:100px 1fr auto;">
+            <span class="nx-process-code" style="font-size:1.3rem;">80cm</span>
+            <p class="nx-process-desc">Headboard, gaming setup &amp; studio wall &bull; from &pound;169</p>
+            <span class="nx-process-tag">Medium</span>
+          </div>
+          <div class="nx-process-row" style="grid-template-columns:100px 1fr auto;">
+            <span class="nx-process-code" style="font-size:1.3rem;">120cm+</span>
+            <p class="nx-process-desc">Wedding backdrop, cafe &amp; commercial storefront &bull; from &pound;249</p>
+            <span class="nx-process-tag">Statement</span>
+          </div>
         </div>
       </div>
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-        <div class="glass-card" style="border-left:3px solid var(--blue);">
-          <div style="font-size:2rem;margin-bottom:12px;"><i class="bi bi-palette" aria-hidden="true"></i></div>
-          <h5 style="font-weight:700;margin-bottom:8px;">2. Digital Proof Sent</h5>
-          <p style="font-size:0.9rem;color:var(--t2);">Our designer creates a digital mockup of your sign within 24 hours. You approve or request changes — unlimited revisions.</p>
-          <div style="font-size:0.8rem;color:var(--blue);font-weight:600;margin-top:8px;"><i class="bi bi-stopwatch" aria-hidden="true"></i> Within: 24 hours</div>
+
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <span class="nx-eyebrow">FREQUENT QUESTIONS</span>
+        <h2 class="nx-section-heading mb-4">Installation &amp; Care</h2>
+        <div class="faq-item open">
+          <button class="faq-question w-100 text-start p-3 bg-transparent border-0 d-flex justify-content-between align-items-center">
+            <span>How easy is it to mount my neon sign?</span><i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer px-3 pb-3">Every sign arrives pre-drilled with brushed silver wall standoffs, screws, and optional hanging chain — setup takes under 5 minutes.</div>
         </div>
-      </div>
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-        <div class="glass-card" style="border-left:3px solid var(--green);">
-          <div style="font-size:2rem;margin-bottom:12px;"><i class="bi bi-tools" aria-hidden="true"></i></div>
-          <h5 style="font-weight:700;margin-bottom:8px;">3. Crafting Begins</h5>
-          <p style="font-size:0.9rem;color:var(--t2);">Once approved, our artisans handcraft your sign from premium LED neon flex. Quality-checked at every step of the build.</p>
-          <div style="font-size:0.8rem;color:var(--green);font-weight:600;margin-top:8px;"><i class="bi bi-stopwatch" aria-hidden="true"></i> Production: 3–5 days</div>
+        <div class="faq-item">
+          <button class="faq-question w-100 text-start p-3 bg-transparent border-0 d-flex justify-content-between align-items-center">
+            <span>Can I dim or flash the brightness?</span><i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer px-3 pb-3">Yes! Every NeonLux sign includes a wireless remote dimmer with 10 brightness levels and party pulse modes.</div>
         </div>
-      </div>
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
-        <div class="glass-card" style="border-left:3px solid var(--purple);">
-          <div style="font-size:2rem;margin-bottom:12px;"><i class="bi bi-check-circle-fill" aria-hidden="true"></i></div>
-          <h5 style="font-weight:700;margin-bottom:8px;">4. Quality Inspection</h5>
-          <p style="font-size:0.9rem;color:var(--t2);">Every sign undergoes our 12-point quality check: glow uniformity, power test, backing finish, cable management and more.</p>
-          <div style="font-size:0.8rem;color:#CE6BFF;font-weight:600;margin-top:8px;"><i class="bi bi-stopwatch" aria-hidden="true"></i> Takes: Same day</div>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-        <div class="glass-card" style="border-left:3px solid var(--neon-orange);">
-          <div style="font-size:2rem;margin-bottom:12px;"><i class="bi bi-box-seam" aria-hidden="true"></i></div>
-          <h5 style="font-weight:700;margin-bottom:8px;">5. Custom Packaging</h5>
-          <p style="font-size:0.9rem;color:var(--t2);">Packed in our bespoke protective case with foam lining. Your sign arrives pristine, ready to hang — with an installation kit.</p>
-          <div style="font-size:0.8rem;color:var(--neon-orange);font-weight:600;margin-top:8px;"><i class="bi bi-stopwatch" aria-hidden="true"></i> Takes: 1 day</div>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-        <div class="glass-card" style="border-left:3px solid var(--neon-yellow);">
-          <div style="font-size:2rem;margin-bottom:12px;"><i class="bi bi-gift" aria-hidden="true"></i></div>
-          <h5 style="font-weight:700;margin-bottom:8px;">6. Delivered & Loved</h5>
-          <p style="font-size:0.9rem;color:var(--t2);">Fast-tracked to your door with tracking. Plug in, hang up, and watch your space come to life. Share it — we love to see!</p>
-          <div style="font-size:0.8rem;color:var(--neon-yellow);font-weight:600;margin-top:8px;"><i class="bi bi-stopwatch" aria-hidden="true"></i> Delivery: 1–3 days</div>
+        <div class="faq-item">
+          <button class="faq-question w-100 text-start p-3 bg-transparent border-0 d-flex justify-content-between align-items-center">
+            <span>Do you make outdoor waterproof signs?</span><i class="bi bi-chevron-down"></i>
+          </button>
+          <div class="faq-answer px-3 pb-3">Yes, our IP54/IP65 sealed outdoor option protects storefronts and garden bars from rain and dust.</div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== SECTION 4: RELATED SERVICES ===== -->
-<section class="section-pad" style="background:var(--bg-1);">
-  <div class="container">
-    <div class="text-center section-header">
-      <div class="badge-neon mb-3" data-aos="fade-up"><i class="bi bi-link-45deg" aria-hidden="true"></i> You May Also Like</div>
-      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Related <span>Services</span></h2>
-    </div>
-    <div class="row g-4">
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
-        <div class="neon-card">
-          <img src="images/wedding-mr-mrs-neon.jpg" alt="Custom wedding neon sign backdrop" style="height:220px;object-fit:cover;" loading="lazy" />
-          <div class="neon-card-overlay">
-            <div class="neon-card-title">Wedding Neon Signs</div>
-            <div style="display:flex;justify-content:space-between;align-items:center;">
-              <div class="neon-card-subtitle">From £169</div>
-              <a href="service-details.html" class="btn-secondary btn-sm">View</a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
-        <div class="neon-card">
-          <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600&auto=format&fit=crop" alt="Gaming room setup with vibrant neon sign" style="height:220px;" loading="lazy" />
-          <div class="neon-card-overlay">
-            <div class="neon-card-title">Gaming Room Signs</div>
-            <div style="display:flex;justify-content:space-between;align-items:center;">
-              <div class="neon-card-subtitle">From £99</div>
-              <a href="service-details.html" class="btn-secondary btn-sm">View</a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
-        <div class="neon-card">
-          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&auto=format&fit=crop" alt="Cafe and business storefront neon signage" style="height:220px;" loading="lazy" />
-          <div class="neon-card-overlay">
-            <div class="neon-card-title">Cafe & Business Signs</div>
-            <div style="display:flex;justify-content:space-between;align-items:center;">
-              <div class="neon-card-subtitle">Custom pricing</div>
-              <a href="contact.html" class="btn-primary btn-sm">Quote</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== SECTION 5: CUSTOMER REVIEWS ===== -->
-<section class="section-pad">
-  <div class="container">
-    <div class="text-center section-header">
-      <div class="badge-neon mb-3" data-aos="fade-up"><i class="bi bi-star-fill" aria-hidden="true"></i> Customer Reviews</div>
-      <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">What They're <span>Saying</span></h2>
-    </div>
-    <div class="row g-4">
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
-        <div class="testimonial-card">
-          <div class="rating">★★★★★</div>
-          <p>"Absolute perfection. The hot pink 'BOSS BABE' sign I ordered lights up my whole room and looks incredible. Quality is far beyond what I expected for the price!"</p>
-          <div class="d-flex align-items-center gap-3">
-            <img src="https://i.pravatar.cc/80?img=9" alt="Emma R." class="reviewer-avatar" />
-            <div>
-              <div style="font-weight:700;font-size:0.9rem;">Emma R.</div>
-              <div style="color:var(--t3);font-size:0.8rem;">London • Verified Buyer</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
-        <div class="testimonial-card" style="border-color:rgba(0,212,255,0.3);">
-          <div class="rating">★★★★★</div>
-          <p>"Ordered a 90cm 'GAME ZONE' sign for my streaming setup. The electric blue glow is insane on camera! My viewers ask about it every stream. Zero regrets."</p>
-          <div class="d-flex align-items-center gap-3">
-            <img src="https://i.pravatar.cc/80?img=15" alt="Tyler K." class="reviewer-avatar" style="border-color:var(--blue);" />
-            <div>
-              <div style="font-weight:700;font-size:0.9rem;">Tyler K.</div>
-              <div style="color:var(--t3);font-size:0.8rem;">Manchester • Twitch Streamer</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
-        <div class="testimonial-card" style="border-color:rgba(191,0,255,0.3);">
-          <div class="rating">★★★★★</div>
-          <p>"Got our business logo made in neon for our salon window. Footfall has literally doubled since we put it up! Every customer mentions it. Best investment we've made."</p>
-          <div class="d-flex align-items-center gap-3">
-            <img src="https://i.pravatar.cc/80?img=26" alt="Alicia M." class="reviewer-avatar" style="border-color:#CE6BFF;" />
-            <div>
-              <div style="font-weight:700;font-size:0.9rem;">Alicia M.</div>
-              <div style="color:var(--t3);font-size:0.8rem;">Bristol • Salon Owner</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== SECTION 6: ORDER CTA ===== -->
-<section class="section-pad" style="background:var(--bg-1);">
-  <div class="container">
-    <div class="row align-items-center g-4" style="background:linear-gradient(135deg,rgba(255,45,120,0.1),rgba(191,0,255,0.08));border:1px solid rgba(255,45,120,0.2);border-radius:28px;padding:50px;">
-      <div class="col-lg-7" data-aos="fade-right">
-        <div class="badge-neon mb-3"><i class="bi bi-lightbulb" aria-hidden="true"></i> Ready to Illuminate?</div>
-        <h2 style="font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;margin-bottom:16px;">Order Your Custom <span style="background:var(--g-pink);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Neon Sign Today</span></h2>
-        <p style="color:var(--t2);">Digital proof within 24 hours, free of charge. No commitment until you're 100% happy with the design.</p>
-        <ul class="feature-list mt-3" style="font-size:0.9rem;">
-          <li><i class="bi bi-check-circle-fill"></i> Free digital proof before production</li>
-          <li><i class="bi bi-check-circle-fill"></i> Unlimited design revisions</li>
-          <li><i class="bi bi-check-circle-fill"></i> 3-year warranty on every sign</li>
-          <li><i class="bi bi-check-circle-fill"></i> Free UK shipping on orders £100+</li>
-        </ul>
-      </div>
-      <div class="col-lg-5 text-lg-end" data-aos="fade-left">
-        <div class="d-flex flex-column gap-3 align-items-lg-end">
-          <a href="contact.html" class="btn-neon btn-neon-lg"><i class="bi bi-lightning-fill"></i> Start My Order</a>
-          <a href="contact.html" class="btn-neon-outline btn-neon-lg"><i class="bi bi-whatsapp"></i> WhatsApp Us</a>
-          <p style="font-size:0.85rem;color:var(--t3);margin:0;"><i class="bi bi-telephone" aria-hidden="true"></i> Call us: +44 20 1234 5678</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
 <!-- ===== FOOTER ===== -->
 <footer class="footer">
   <div class="container">
     <div class="row g-5">
       <div class="col-lg-4">
-        <a href="index.html" class="footer-brand" aria-label="NeonLux Home"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="logo-text">Neon<span>Lux</span></span></a>
-        <p class="footer-desc">Premium custom neon word signs & room decor. Handcrafted with precision for bedrooms, gaming rooms, cafes, events and businesses since 2019.</p>
+        <a href="index.html" class="footer-brand" aria-label="NeonLux Home"><span class="logo-mark" aria-hidden="true"><img src="./images/contact-sculpture.png" alt=""></span><span class="logo-text">Neon<span>Lux</span></span></a>
+        <p class="footer-desc">Premium custom neon word signs &amp; room decor. Handcrafted with precision for bedrooms, gaming rooms, cafes, events and businesses since 2019.</p>
         <div class="social-links">
           <a href="#" class="social-link" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
           <a href="#" class="social-link" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
@@ -608,7 +183,6 @@
         <h6 class="footer-heading">Pages</h6>
         <ul class="footer-links">
           <li><a href="index.html"><i class="bi bi-arrow-right-short"></i> Home</a></li>
-          <li><a href="home2.html"><i class="bi bi-arrow-right-short"></i> Home2</a></li>
           <li><a href="about.html"><i class="bi bi-arrow-right-short"></i> About Us</a></li>
           <li><a href="services.html"><i class="bi bi-arrow-right-short"></i> Services</a></li>
           <li><a href="blog.html"><i class="bi bi-arrow-right-short"></i> Blog</a></li>
@@ -631,21 +205,12 @@
         <p style="font-size:0.9rem;color:var(--t2);margin-bottom:16px;">Get exclusive deals, new designs and neon inspiration delivered to your inbox.</p>
         <form class="newsletter-form" style="display:flex;gap:8px;">
           <input type="email" class="form-control" placeholder="Your email" required style="flex:1;" />
-          <button type="submit" class="btn-neon" style="padding:14px 20px;white-space:nowrap;"><i class="bi bi-send-fill"></i></button>
+          <button type="submit" class="btn-neon" style="padding:14px 20px;white-space:nowrap;" aria-label="Subscribe"><i class="bi bi-send-fill"></i></button>
         </form>
-        <div class="mt-4">
-          <div style="font-size:0.85rem;color:var(--t3);margin-bottom:8px;">Accepted Payments</div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <span style="padding:4px 12px;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:8px;font-size:0.8rem;color:var(--t2);"><i class="bi bi-credit-card" aria-hidden="true"></i> Visa</span>
-            <span style="padding:4px 12px;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:8px;font-size:0.8rem;color:var(--t2);"><i class="bi bi-credit-card" aria-hidden="true"></i> Mastercard</span>
-            <span style="padding:4px 12px;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:8px;font-size:0.8rem;color:var(--t2);"><i class="bi bi-paypal" aria-hidden="true"></i> PayPal</span>
-          </div>
-        </div>
       </div>
     </div>
-
     <div class="footer-bottom">
-      <p>© 2026 NeonLux. All rights reserved. Crafted with <i class="bi bi-heart-fill" aria-hidden="true"></i> & neon glow.</p>
+      <p>&copy; 2026 NeonLux. All rights reserved. Crafted with <i class="bi bi-heart-fill" aria-hidden="true"></i> &amp; neon glow.</p>
       <div class="d-flex gap-3 flex-wrap">
         <a href="#" style="color:var(--t3);font-size:0.85rem;">Privacy Policy</a>
         <a href="#" style="color:var(--t3);font-size:0.85rem;">Terms of Service</a>
@@ -656,7 +221,6 @@
 </footer>
 
 <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
-
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 <script>AOS.init({ once: true, duration: 700, offset: 80 });</script>

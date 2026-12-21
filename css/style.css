@@ -794,43 +794,6 @@ body { padding-top: 72px; }
   transform: rotate(15deg);
 }
 
-/* RTL Direction toggle */
-.rtl-toggle,
-.rtl-toggle-btn {
-  height: 38px;
-  padding: 0 12px;
-  border-radius: 99px;
-  border: 1.5px solid var(--glass-border);
-  background: var(--glass-bg);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  cursor: pointer;
-  transition: all var(--t-fast) var(--ease);
-  color: var(--t2);
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  flex-shrink: 0;
-  text-decoration: none;
-  line-height: 1;
-}
-
-.rtl-toggle:hover,
-.rtl-toggle-btn:hover {
-  border-color: var(--pink);
-  background: rgba(255,45,120,0.08);
-  color: var(--pink);
-  transform: translateY(-1px);
-}
-
-.rtl-toggle-btn i,
-.rtl-toggle i {
-  font-size: 0.85rem;
-  color: var(--pink);
-}
-
 /* Mobile nav — dropdown panel, scroll-safe, buttons never overflow */
 @media (max-width: 991px) {
   .navbar > .container { flex-wrap: wrap; }
@@ -2641,12 +2604,6 @@ textarea.form-control { min-height: 120px !important; resize: vertical !importan
 }
 
 /* ============================================================
-   RTL
-   ============================================================ */
-[dir="rtl"] .footer-links a:hover { transform: translateX(-3px); }
-[dir="rtl"] .step-connector { right: auto; left: -50%; }
-
-/* ============================================================
    RESPONSIVE
    ============================================================ */
 @media (max-width: 1200px) {
@@ -3313,64 +3270,6 @@ h3 i.bi {
 [data-theme="light"] .neon-color-btn.active { border-color: #0D0D1A !important; }
 
 /* ============================================================
-   RTL LAYOUT (both themes — flex/grid mirror automatically via dir;
-   only physical left/right cases need overrides below)
-   ============================================================ */
-.rtl-toggle:hover,
-.rtl-toggle-btn:hover { transform: none; }
-
-/* Bootstrap LTR-build physical utilities used in markup */
-[dir="rtl"] .ms-auto { margin-right: auto !important; margin-left: 0 !important; }
-[dir="rtl"] .dropdown-menu { text-align: right; }
-[dir="rtl"] .nav-trigger-group { margin-left: 0 !important; margin-right: auto !important; }
-[dir="rtl"] .btn-neon .bi-arrow-right { transform: rotate(180deg); }
-
-/* Hardcoded left-aligned text blocks */
-[dir="rtl"] [style*="text-align:left"] { text-align: right !important; }
-
-/* Hover slide / indent directions */
-[dir="rtl"] .footer-links a:hover { transform: translateX(-3px); }
-[dir="rtl"] .teaser-item:hover { transform: translateX(-4px); }
-[dir="rtl"] .toc a:hover { padding-left: 0; padding-right: 8px; }
-
-/* Floating corners: badges, ribbons, buttons, toasts */
-[dir="rtl"] .neon-card-badge { right: auto; left: 12px; }
-[dir="rtl"] .pricing-card.featured::before { right: auto; left: -28px; transform: rotate(-45deg); }
-[dir="rtl"] .back-to-top { right: auto; left: 24px; }
-[dir="rtl"] .toast-neon { left: auto; right: 28px; }
-[dir="rtl"] .lightbox-close { right: auto; left: 18px; }
-[dir="rtl"] .glass-card [style*="top:12px;left:12px"] { left: auto !important; right: 12px !important; }
-[dir="rtl"] [style*="bottom:12px;right:12px"] { right: auto !important; left: 12px !important; }
-[dir="rtl"] [style*="top:16px;right:16px"]:not(.theme-toggle) { right: auto !important; left: 16px !important; }
-
-/* Carousel arrows mirror sides (inline offsets need !important) */
-[dir="rtl"] .carousel-control-prev { left: auto !important; right: 20px !important; }
-[dir="rtl"] .carousel-control-next { right: auto !important; left: 20px !important; }
-
-/* Inputs with embedded side buttons (search boxes, password toggle) */
-[dir="rtl"] .password-toggle { right: auto; left: 16px; }
-[dir="rtl"] input[style*="padding-right:50px"] { padding-right: 16px !important; padding-left: 50px !important; }
-[dir="rtl"] input[style*="padding-right:60px"] { padding-right: 16px !important; padding-left: 60px !important; }
-[dir="rtl"] [style*="position:absolute;right:6px"] { right: auto !important; left: 6px !important; }
-
-/* Login split-screen sides */
-[dir="rtl"] [style*="position:fixed;left:0"] { left: auto !important; right: 0 !important; }
-
-/* Article quote accent side */
-[dir="rtl"] .article-body blockquote {
-  border-left: none;
-  border-right: 4px solid var(--pink);
-  border-radius: 16px 0 0 16px;
-}
-
-@media (max-width: 768px) {
-  [dir="rtl"] .back-to-top { left: 16px; }
-}
-@media (min-width: 992px) {
-  [dir="rtl"] .text-lg-end { text-align: left !important; }
-}
-
-/* ============================================================
    EXPANDED COMPLETED PROJECTS / CASE STUDY CARDS
    ============================================================ */
 .project-card {
@@ -3593,16 +3492,6 @@ h3 i.bi {
   color: #0B7A3B;
 }
 
-[dir="rtl"] .project-card-badge {
-  left: auto;
-  right: 14px;
-}
-
-[dir="rtl"] .project-card-price {
-  right: auto;
-  left: 14px;
-}
-
 /* ============================================================
    HOME REDESIGN — Obsidian & Iridescent Fluid Aesthetic
    ============================================================ */
@@ -3638,7 +3527,6 @@ body.home-redesign .navbar.scrolled,
   width: min(calc(100% - 32px), 1160px);
   padding: 8px 20px !important;
   background: rgba(8, 5, 16, 0.9) !important;
-  border-color: rgba(255, 45, 120, 0.36);
   box-shadow: 0 16px 48px rgba(0, 0, 0, 0.72), 0 0 32px rgba(255, 45, 120, 0.18), 0 0 18px rgba(0, 200, 248, 0.12) !important;
 }
 
@@ -4871,6 +4759,187 @@ body.home-redesign {
   mix-blend-mode: normal;
   -webkit-mask-image: none;
   mask-image: none;
+}
+
+/* ============================================================
+   SUBPAGES — Consistent Obsidian & Iridescent Maximalist Theme
+   ============================================================ */
+.nx-subhero {
+  position: relative;
+  padding: 152px 0 72px;
+  background: #12061c;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.nx-subhero > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.nx-subhero-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: clamp(2.4rem, 5.5vw, 4.4rem);
+  font-weight: 900;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.nx-subhero-title span {
+  background: linear-gradient(120deg, #ffffff 10%, #f1d9ff 55%, #ff5ea8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.nx-section {
+  position: relative;
+  padding: 96px 0;
+}
+
+.nx-glass-panel {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.045), rgba(176, 32, 255, 0.04));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 32px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+body.home-redesign .filter-btn {
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.78);
+  transition: all 0.25s var(--ease);
+}
+
+body.home-redesign .filter-btn.active,
+body.home-redesign .filter-btn:hover {
+  background: linear-gradient(135deg, rgba(255, 45, 120, 0.3), rgba(176, 32, 255, 0.36));
+  border-color: rgba(255, 45, 120, 0.75);
+  color: #ffffff;
+  box-shadow: 0 0 22px rgba(176, 32, 255, 0.28);
+}
+
+body.home-redesign .faq-item {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+body.home-redesign .faq-question {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+body.home-redesign .faq-answer {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.nx-stat-pill {
+  padding: 22px 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+.nx-stat-pill .counter-number {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: 2.1rem;
+  font-weight: 900;
+  background: linear-gradient(120deg, #ffffff, #f1d9ff, #ff5ea8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.nx-stat-pill .counter-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+  margin-top: 4px;
+}
+
+.nx-countdown-box {
+  min-width: 86px;
+  padding: 18px 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  text-align: center;
+}
+
+.nx-countdown-num {
+  display: block;
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 900;
+  line-height: 1;
+  color: #ffffff;
+}
+
+.nx-countdown-lbl {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.58);
+}
+
+[data-theme="light"] .nx-subhero {
+  background: #F4F3FA;
+  border-bottom-color: rgba(13, 13, 26, 0.08);
+}
+
+[data-theme="light"] .nx-subhero-title,
+[data-theme="light"] .nx-countdown-num,
+[data-theme="light"] body.home-redesign .faq-question {
+  color: #0D0D1A;
+}
+
+[data-theme="light"] .nx-subhero-title span {
+  background: linear-gradient(120deg, #1b0a2e 10%, #7C0FCC 65%, #C2005A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+[data-theme="light"] .nx-glass-panel,
+[data-theme="light"] .nx-stat-pill,
+[data-theme="light"] .nx-countdown-box,
+[data-theme="light"] body.home-redesign .faq-item {
+  background: #FFFFFF;
+  border-color: rgba(13, 13, 26, 0.09);
+}
+
+[data-theme="light"] body.home-redesign .faq-answer,
+[data-theme="light"] .nx-stat-pill .counter-label,
+[data-theme="light"] .nx-countdown-lbl {
+  color: #444460;
+}
+
+[data-theme="light"] body.home-redesign .filter-btn {
+  background: #FFFFFF;
+  border-color: rgba(13, 13, 26, 0.14);
+  color: #2A2A40;
+}
+
+[data-theme="light"] body.home-redesign .filter-btn.active,
+[data-theme="light"] body.home-redesign .filter-btn:hover {
+  background: #0D0D1A;
+  color: #FFFFFF;
+  border-color: #0D0D1A;
 }
 
 /* ============================================================
