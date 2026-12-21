@@ -580,7 +580,9 @@ body { padding-top: 72px; }
 
 .navbar-brand .logo-text,
 .footer-brand .logo-text {
-  background: linear-gradient(to bottom, white, grey, rgb(74,74,74));
+  background: linear-gradient(180deg, #ffffff 0%, #f1d9ff 65%, #cfa6e8 100%);
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-weight: 900;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -4940,6 +4942,228 @@ body.home-redesign .faq-answer {
   background: #0D0D1A;
   color: #FFFFFF;
   border-color: #0D0D1A;
+}
+
+/* ============================================================
+   EDITORIAL MAXIMALIST FOOTER (Retool-inspired + NeonLux Theme)
+   ============================================================ */
+body.home-redesign .footer.nx-footer {
+  position: relative;
+  background: radial-gradient(circle at 50% 100%, rgba(176, 32, 255, 0.14) 0%, rgba(255, 45, 120, 0.06) 32%, transparent 65%), #05030a;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 76px 0 36px;
+  overflow: hidden;
+}
+
+.nx-footer-cols {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 28px;
+  margin-bottom: 52px;
+}
+
+.nx-footer-col {
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.nx-footer-kicker {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.48);
+  margin-bottom: 18px;
+}
+
+.nx-footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nx-footer-list a {
+  color: rgba(255, 255, 255, 0.88);
+  text-decoration: none;
+  font-size: 0.96rem;
+  font-weight: 500;
+  transition: color 0.25s var(--ease), transform 0.25s var(--ease);
+  display: inline-block;
+}
+
+.nx-footer-list a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 14px rgba(255, 45, 120, 0.55);
+  transform: translateX(3px);
+}
+
+.nx-footer-cta-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.nx-footer-pill-solid {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: linear-gradient(120deg, #ffffff 0%, #f1d9ff 100%);
+  color: #05030a;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.25s var(--ease);
+}
+
+.nx-footer-pill-solid:hover {
+  background: linear-gradient(120deg, #FF2D78 0%, #B020FF 100%);
+  color: #ffffff;
+  box-shadow: 0 0 24px rgba(255, 45, 120, 0.4);
+  transform: translateY(-2px);
+}
+
+.nx-footer-pill-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.25s var(--ease);
+}
+
+.nx-footer-pill-outline:hover {
+  border-color: #B020FF;
+  background: rgba(176, 32, 255, 0.16);
+  color: #ffffff;
+}
+
+.nx-footer-legal {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nx-footer-legal a {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.48);
+  text-decoration: none;
+  transition: color 0.2s var(--ease);
+}
+
+.nx-footer-legal a:hover {
+  color: #ffffff;
+}
+
+.nx-footer-copy {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  margin-top: auto;
+}
+
+.nx-footer-megamark {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.5vw, 32px);
+  padding-top: 12px;
+}
+
+.nx-footer-megamark img {
+  width: clamp(56px, 9.5vw, 132px);
+  height: auto;
+  flex-shrink: 0;
+}
+
+.nx-footer-wordmark {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-size: clamp(3.4rem, 13vw, 11.4rem);
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 0.86;
+  background: linear-gradient(180deg, #ffffff 0%, #f1d9ff 65%, #cfa6e8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  user-select: none;
+}
+
+@media (max-width: 991.98px) {
+  .nx-footer-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 20px;
+  }
+  .nx-footer-col:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .nx-footer-cols {
+    grid-template-columns: 1fr;
+  }
+}
+
+[data-theme="light"] body.home-redesign .footer.nx-footer {
+  background: #F4F3FA;
+  border-top-color: rgba(13, 13, 26, 0.1);
+}
+
+[data-theme="light"] .nx-footer-col {
+  border-left-color: rgba(13, 13, 26, 0.14);
+}
+
+[data-theme="light"] .nx-footer-kicker,
+[data-theme="light"] .nx-footer-legal a,
+[data-theme="light"] .nx-footer-copy {
+  color: #52526E;
+}
+
+[data-theme="light"] .nx-footer-list a {
+  color: #0D0D1A;
+}
+
+[data-theme="light"] .nx-footer-pill-solid {
+  background: #0D0D1A;
+  color: #FFFFFF;
+}
+
+[data-theme="light"] .nx-footer-pill-outline {
+  border-color: rgba(13, 13, 26, 0.28);
+  color: #0D0D1A;
+}
+
+[data-theme="light"] .nx-footer-wordmark {
+  background: linear-gradient(180deg, #1b0a2e 0%, #5a189a 65%, #9d174d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 /* ============================================================
