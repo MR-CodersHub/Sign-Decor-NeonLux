@@ -2588,8 +2588,10 @@ textarea.form-control { min-height: 120px !important; resize: vertical !importan
 .neon-preview-text {
   position: relative;
   font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(2rem, 5vw, 4rem);
+  font-size: clamp(1.6rem, 5vw, 4rem);
   letter-spacing: 0.05em;
+  overflow-wrap: anywhere;
+  word-break: break-word;
   animation: neonFlicker 4s linear infinite;
 }
 
@@ -3616,13 +3618,14 @@ body.home-redesign .navbar.scrolled,
 /* Outlined Watermark Display Text */
 .watermark-outline {
   font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-  font-size: clamp(3.4rem, 8.5vw, 7.5rem);
+  font-size: clamp(2.1rem, 8.5vw, 7.5rem);
   font-weight: 900;
   letter-spacing: 0.06em;
   line-height: 0.9;
   text-transform: uppercase;
   color: transparent;
   -webkit-text-stroke: 1px rgba(255, 255, 255, 0.13);
+  max-width: 100%;
   user-select: none;
   pointer-events: none;
 }
@@ -3700,7 +3703,7 @@ body.home-redesign .navbar.scrolled,
   z-index: 1;
   margin: 0;
   font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-  font-size: clamp(3.6rem, 13.5vw, 11.25rem);
+  font-size: clamp(2.35rem, 12.2vw, 11.25rem);
   font-weight: 900;
   letter-spacing: 0.04em;
   line-height: 0.9;
@@ -5096,14 +5099,14 @@ body.home-redesign .footer.nx-footer {
 }
 
 .nx-footer-megamark img {
-  width: clamp(56px, 9.5vw, 132px);
+  width: clamp(42px, 9.5vw, 132px);
   height: auto;
   flex-shrink: 0;
 }
 
 .nx-footer-wordmark {
   font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-  font-size: clamp(3.4rem, 13vw, 11.4rem);
+  font-size: clamp(2.35rem, 13vw, 11.4rem);
   font-weight: 900;
   letter-spacing: -0.035em;
   line-height: 0.86;
@@ -5164,6 +5167,132 @@ body.home-redesign .footer.nx-footer {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+
+/* ============================================================
+   MOBILE RESPONSIVENESS PASS (320px - 767px)
+   Preserves desktop layout while preventing overflow or cramping
+   ============================================================ */
+html,
+body.home-redesign {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+.nx-sizing-row {
+  grid-template-columns: 100px 1fr auto;
+}
+
+@media (max-width: 767.98px) {
+  .nx-about,
+  .nx-services,
+  .nx-process,
+  .nx-contact,
+  .nx-section {
+    padding: 68px 0;
+  }
+
+  .nx-subhero {
+    padding: 120px 0 52px;
+  }
+
+  .nx-statement {
+    padding: 76px 0 60px;
+  }
+
+  .nx-wave-stage {
+    min-height: 210px;
+    margin-bottom: 48px;
+  }
+
+  .nx-hero-center-sculpture {
+    width: clamp(160px, 46vw, 320px);
+  }
+}
+
+@media (max-width: 575.98px) {
+  body.home-redesign .navbar,
+  .navbar,
+  body.home-redesign .navbar.scrolled,
+  .navbar.scrolled {
+    width: calc(100% - 16px);
+    top: 10px;
+    padding: 8px 14px !important;
+    border-radius: 18px;
+  }
+
+  .navbar-brand {
+    font-size: 1.35rem;
+  }
+
+  .nx-hero {
+    padding: 98px 0 36px;
+    min-height: 92svh;
+  }
+
+  .nx-hero-stage {
+    padding: 28px 12px;
+  }
+
+  .nx-sizing-row {
+    grid-template-columns: 1fr auto;
+    gap: 8px 12px;
+    padding: 20px 14px;
+  }
+
+  .nx-sizing-row .nx-process-desc {
+    grid-column: 1 / -1;
+  }
+
+  .nx-designer-box,
+  .nx-glass-panel {
+    padding: 22px 16px;
+  }
+
+  .neon-preview {
+    padding: 36px 16px;
+  }
+
+  .nx-client-tile {
+    height: 58px;
+    padding: 0 8px;
+    font-size: 0.7rem;
+  }
+
+  .nx-countdown-box {
+    min-width: 64px;
+    flex: 1 1 64px;
+    max-width: 82px;
+    padding: 14px 8px;
+  }
+
+  .nx-countdown-num {
+    font-size: 1.55rem;
+  }
+
+  .nx-countdown-lbl {
+    font-size: 0.62rem;
+  }
+
+  body.home-redesign .footer.nx-footer {
+    padding: 52px 0 28px;
+  }
+
+  .nx-footer-cols {
+    gap: 22px;
+    margin-bottom: 34px;
+  }
+
+  .nx-footer-col {
+    padding-left: 16px;
+  }
+
+  .nx-promo-strip {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 0.74rem;
+    padding: 10px 12px;
+  }
 }
 
 /* ============================================================
